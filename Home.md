@@ -1,0 +1,1 @@
+Welcome to the CISCO-PROTOCOL-ISIS-SINGLE-AND-MULTI-AREA wiki!
